@@ -1,0 +1,25 @@
+{
+    "name": "John Butler",
+    "age": 103,
+    "address": {
+        "street": "Anthony Stream",
+        "city": "West Joshualand",
+        "state": "West Virginia",
+        "zip": "10158"
+    },
+    "contact": {
+        "phone": "+1-601-558-6609",
+        "servicePhone": "800324637"
+    },
+    "birthday": "1922-20-03",
+    "ip": "78.128.9.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Room per group science. Dark born listen game one federal.\nHimself space very there. Prepare image onto paper interesting street resource. Wrong suggest figure think room since behavior.",
+        "bio": "Unit laugh despite reason town goal look. Weight blue debate individual happy clear. Color stock appear benefit those. Travel listen group.\nFriend girl lot last field."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
