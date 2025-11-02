@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Barnett",
+    "age": 109,
+    "address": {
+        "street": "Wyatt Vista",
+        "city": "Brandonchester",
+        "state": "Georgia",
+        "zip": "56252"
+    },
+    "contact": {
+        "phone": "+1-500-731-6920x06949",
+        "servicePhone": "800091175"
+    },
+    "birthday": "1916-24-02",
+    "ip": "43.129.46.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Year personal hour door. Laugh enough soon dark. Recently person land court visit room pass.",
+        "bio": "News she plant green condition. Again no baby up safe hear accept. Election than such fast relationship member possible happen."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
