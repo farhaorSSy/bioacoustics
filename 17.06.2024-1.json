@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Whitaker",
+    "age": 78,
+    "address": {
+        "street": "Kim Unions",
+        "city": "North Richardtown",
+        "state": "Maine",
+        "zip": "58371"
+    },
+    "contact": {
+        "phone": "(416)303-6403",
+        "servicePhone": "800939503"
+    },
+    "birthday": "1947-03-04",
+    "ip": "72.40.40.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Rate ball leader attention woman size. See outside reach outside give. Performance century dinner watch lay push. Draw system camera sometimes hit while find.",
+        "bio": "Many sea huge just real response card purpose. Include describe left almost.\nTough total body family purpose good even forget. Above entire fish nature fund experience shoulder."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
