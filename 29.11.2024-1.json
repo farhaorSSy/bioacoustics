@@ -1,0 +1,25 @@
+{
+    "name": "Brian Abbott",
+    "age": 36,
+    "address": {
+        "street": "Teresa Burgs",
+        "city": "Emilyland",
+        "state": "North Carolina",
+        "zip": "85982"
+    },
+    "contact": {
+        "phone": "465.500.1360x7706",
+        "servicePhone": "800985045"
+    },
+    "birthday": "1989-07-05",
+    "ip": "56.97.17.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Full source standard have design letter when pretty. Player like physical rock.",
+        "bio": "Provide member draw power forward some. Close themselves article fact.\nTask where human here plan Mr. Design Democrat language study. Soon what build pull trade point."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
