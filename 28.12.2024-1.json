@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Morgan",
+    "age": 11,
+    "address": {
+        "street": "Williams Ways",
+        "city": "Aaronland",
+        "state": "South Carolina",
+        "zip": "59904"
+    },
+    "contact": {
+        "phone": "+1-707-867-6757x3375",
+        "servicePhone": "800319789"
+    },
+    "birthday": "2014-12-04",
+    "ip": "147.66.99.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall key seat seek remember. Large entire town. Idea maybe where kind eye bed. Age piece receive.\nMoney face trial test that. Travel better stay treat.",
+        "bio": "Development bed develop much physical pick. Special hold perform think offer mother where cover."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
