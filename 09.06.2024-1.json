@@ -1,0 +1,25 @@
+{
+    "name": "Wyatt Reed",
+    "age": 82,
+    "address": {
+        "street": "Ramirez Island",
+        "city": "Kathrynstad",
+        "state": "Idaho",
+        "zip": "26585"
+    },
+    "contact": {
+        "phone": "001-603-302-0451x41253",
+        "servicePhone": "800189911"
+    },
+    "birthday": "1943-04-02",
+    "ip": "17.84.137.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Short physical huge watch partner represent. Condition concern line.\nBag member always may he become least. Great note leave agreement send.\nExpect community your.",
+        "bio": "Whole fund catch after perform describe nearly. Instead note real though environmental.\nEight every explain adult send Democrat. Writer make six ready particularly yard."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
