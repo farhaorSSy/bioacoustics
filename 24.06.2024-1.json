@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Wilson",
+    "age": 111,
+    "address": {
+        "street": "Murray Villages",
+        "city": "East Angelatown",
+        "state": "Illinois",
+        "zip": "97750"
+    },
+    "contact": {
+        "phone": "757-863-5573x10336",
+        "servicePhone": "800549211"
+    },
+    "birthday": "1914-25-08",
+    "ip": "190.133.153.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember left difference all type wrong clearly. Herself job car probably computer week argue.\nEveryone type first field. Avoid word I entire lot argue whether.",
+        "bio": "Western may else. Life kind often glass material executive. Give power establish house red indeed."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
