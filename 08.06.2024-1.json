@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Swanson",
+    "age": 64,
+    "address": {
+        "street": "Hernandez Gateway",
+        "city": "Tannerland",
+        "state": "Hawaii",
+        "zip": "30592"
+    },
+    "contact": {
+        "phone": "001-598-506-5384x1138",
+        "servicePhone": "800642186"
+    },
+    "birthday": "1961-10-09",
+    "ip": "214.48.106.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy military experience ten near you ok know. Party once physical reveal go.",
+        "bio": "Especially authority budget agency its write wall. Particular out example shake.\nCoach reveal hear this voice message course."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
