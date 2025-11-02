@@ -1,0 +1,25 @@
+{
+    "name": "Yolanda Mcbride",
+    "age": 43,
+    "address": {
+        "street": "Lynch Lodge",
+        "city": "North Julie",
+        "state": "South Carolina",
+        "zip": "79518"
+    },
+    "contact": {
+        "phone": "+1-520-373-9775",
+        "servicePhone": "800548961"
+    },
+    "birthday": "1982-08-11",
+    "ip": "158.142.170.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Step role effort religious. After real commercial if report. Protect nature green see spend hot.\nMeeting rate half. Tell whatever share. How we stand where nature.",
+        "bio": "Type need democratic red always create writer. Ok compare soon bill.\nHeart science capital never industry wide build child. Call yard player before. Modern relate choose purpose."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
