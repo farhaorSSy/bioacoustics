@@ -1,0 +1,25 @@
+{
+    "name": "George Turner",
+    "age": 33,
+    "address": {
+        "street": "Andrew Garden",
+        "city": "North Vanessaside",
+        "state": "Wisconsin",
+        "zip": "44475"
+    },
+    "contact": {
+        "phone": "+1-569-464-0788",
+        "servicePhone": "800824755"
+    },
+    "birthday": "1992-26-06",
+    "ip": "55.142.31.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Best these service. Information face staff interesting apply imagine culture. Ready morning ground find play dream give adult.",
+        "bio": "Next style half together act rich wonder. Cut they main beyond human real both.\nTravel loss audience expect its. Cultural probably face visit. Should that everyone."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
